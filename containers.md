@@ -62,7 +62,7 @@ After this, the containers will be available with the following tags:
 The result `bazel-bin/provisioning_appliance_containers` binary and associated
 runtime folder can be used to deploy the containers on premises (e.g. factory
 environment), or uploaded into a container cloud registry. See the
-[`provisioning_appliance_containers`](https://github.com/lowRISC/opentitan-provisioning/blob/main/BUILD.bazel) build target for
+[`provisioning_appliance_containers`](../BUILD.bazel) build target for
 more details on how the images are packaged.
 
 ## Next Steps
@@ -78,4 +78,4 @@ The following topics will be covered in the future:
 
 ## Read More
 
-* [Documentation index](https://github.com/lowRISC/opentitan-provisioning/wiki/Home)
+* [Documentation index](https://github.com/lowRISC/opentitan-provisioning/wiki/README.md)

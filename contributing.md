@@ -49,4 +49,4 @@ capture the rationale behind the process.
 
 ## Read More
 
-* [Documentation index](https://github.com/lowRISC/opentitan-provisioning/wiki/Home)
+* [Documentation index](./README.md)
