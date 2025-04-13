@@ -4,17 +4,17 @@
 
 ## Components
 
-* [Provisioning Appliance](https://github.com/lowRISC/opentitan-provisioning/wiki/pa.md)
-* [Secure Provisioning Module](https://github.com/lowRISC/opentitan-provisioning/wiki/spm.md)
-* [Automated Test Equipment Client](https://github.com/lowRISC/opentitan-provisioning/wiki/ate.md)
+* [Provisioning Appliance](https://github.com/lowRISC/opentitan-provisioning/wiki/pa)
+* [Secure Provisioning Module](https://github.com/lowRISC/opentitan-provisioning/wiki/spm)
+* [Automated Test Equipment Client](https://github.com/lowRISC/opentitan-provisioning/wiki/ate)
 
 ## Infrastructure
 
-* [Authentication](https://github.com/lowRISC/opentitan-provisioning/wiki/auth.md)
-* [Containers](https://github.com/lowRISC/opentitan-provisioning/wiki/containers.md)
-* [HSM Configuration](https://github.com/lowRISC/opentitan-provisioning/wiki/hsm.md)
+* [Authentication](https://github.com/lowRISC/opentitan-provisioning/wiki/auth)
+* [Containers](https://github.com/lowRISC/opentitan-provisioning/wiki/containers)
+* [HSM Configuration](https://github.com/lowRISC/opentitan-provisioning/wiki/hsm)
 
 ## Development Guides
 
-* [Contribution Guide](https://github.com/lowRISC/opentitan-provisioning/wiki/contributing.md)
-* [Deployment Guide](https://github.com/lowRISC/opentitan-provisioning/wiki/deployment.md)
+* [Contribution Guide](https://github.com/lowRISC/opentitan-provisioning/wiki/contributing)
+* [Deployment Guide](https://github.com/lowRISC/opentitan-provisioning/wiki/deployment)
