@@ -24,7 +24,7 @@ credentials. Such credentials will be provided by [ATE](https://github.com/lowRI
 
 The following command generates keys and certificates for all endpoints. The
 `SubjectAltName` is set to `localhost`. All clients should connect using this
-address. See the [script](../config/dev/certs/gen_certs.sh) implementation for
+address. See the [script](https://github.com/lowRISC/opentitan-provisioning/blob/main/config/dev/certs/gen_certs.sh) implementation for
 more details.
 
 ```console
@@ -36,4 +36,4 @@ servers and clients.
 
 ## Read More
 
-* [Documentation index](https://github.com/lowRISC/opentitan-provisioning/wiki/README)
+* [Documentation index](https://github.com/lowRISC/opentitan-provisioning/wiki/Home)

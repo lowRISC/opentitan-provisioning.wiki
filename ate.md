@@ -32,4 +32,4 @@ bazel-bin/src/ate/ate_main \
 ## Read More
 
 * [Provisioning Appliance](https://github.com/lowRISC/opentitan-provisioning/wiki/pa)
-* [Documentation index](https://github.com/lowRISC/opentitan-provisioning/wiki/README)
+* [Documentation index](https://github.com/lowRISC/opentitan-provisioning/wiki/Home)

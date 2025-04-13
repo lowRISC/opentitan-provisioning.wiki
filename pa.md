@@ -5,7 +5,7 @@ The Provisioning Service is used for securely (wrapped) storing SKU material
 in an offline HSM and provisioning the SKU material into the [SPM](https://github.com/lowRISC/opentitan-provisioning/wiki/spm).
 
 The Provisioning Appliance Service definition is defined in a protobuf file
-under [`src/pa/proto/pa.proto`](../src/pa/proto/pa.proto).
+under [`src/pa/proto/pa.proto`](https://github.com/lowRISC/opentitan-provisioning/blob/main/src/pa/proto/pa.proto).
 
 ## Developer Notes
 
@@ -69,4 +69,4 @@ $ bazel run //src/pa:loadtest -- \
 ## Read More
 
 * [Secure Provisioning Module](https://github.com/lowRISC/opentitan-provisioning/wiki/spm)
-* [Documentation index](https://github.com/lowRISC/opentitan-provisioning/wiki/README)
+* [Documentation index](https://github.com/lowRISC/opentitan-provisioning/wiki/Home)
