@@ -1,1 +1,1 @@
-Welcome to the opentitan-provisioning wiki!
+README.md
