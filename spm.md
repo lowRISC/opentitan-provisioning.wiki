@@ -1,7 +1,7 @@
 # Secure Provisioning Module (SPM)
 
 The Secure Provisioning Module (SPM) is part of the
-[Provisioning Appliance](./pa.md) (PA), and is responsible for implementing
+[Provisioning Appliance](https://github.com/lowRISC/opentitan-provisioning/wiki/pa.md) (PA), and is responsible for implementing
 secure operations (e.g. signing with a private manufacturer key). The SPM may
 interface to an HSM or a Secure Element (SE), used to implement physical
 protection.
@@ -110,7 +110,7 @@ $ config/dev/token_init.sh
 
 Run the following steps before proceeding.
 
-* Generate [enpoint certificates](./auth.md#endpoint-certificates).
+* Generate [enpoint certificates](https://github.com/lowRISC/opentitan-provisioning/wiki/auth.md#endpoint-certificates).
 * Initialize the [softHSM2 token](#configure-softhsm2).
 
 Start the SPM server after setting the SoftHSM2 envars with mTLS enabled.
@@ -131,6 +131,6 @@ YYYY/mm/DD HH:MM:DD Server is now listening on port: 5000
 
 ## Read More
 
-* [HSM Configuration](./hsm.md)
-* [Provisioning Appliance](./pa.md)
-* [Documentation index](./README.md)
+* [HSM Configuration](https://github.com/lowRISC/opentitan-provisioning/wiki/hsm.md)
+* [Provisioning Appliance](https://github.com/lowRISC/opentitan-provisioning/wiki/pa.md)
+* [Documentation index](https://github.com/lowRISC/opentitan-provisioning/wiki/README.md)
