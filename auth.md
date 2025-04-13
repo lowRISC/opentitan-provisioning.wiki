@@ -6,7 +6,7 @@ data exchanged between clients and servers.
 In addition, a token based authentication layer is implemented
 to authenticate client requests at the call level. The provisioning
 system manages credentials mapping allowed service calls to SKU/client
-credentials. Such credentials will be provided by [ATE](ate.md) clients.
+credentials. Such credentials will be provided by [ATE](./ate.md) clients.
 
 ## References
 
@@ -36,4 +36,4 @@ servers and clients.
 
 ## Read More
 
-* [Documentation index](README.md)
+* [Documentation index](./README.md)

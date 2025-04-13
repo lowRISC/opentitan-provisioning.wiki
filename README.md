@@ -4,17 +4,17 @@
 
 ## Components
 
-* [Provisioning Appliance](pa.md)
-* [Secure Provisioning Module](spm.md)
-* [Automated Test Equipment Client](ate.md)
+* [Provisioning Appliance](./pa.md)
+* [Secure Provisioning Module](./spm.md)
+* [Automated Test Equipment Client](./ate.md)
 
 ## Infrastructure
 
-* [Authentication](auth.md)
-* [Containers](containers.md)
-* [HSM Configuration](hsm.md)
+* [Authentication](./auth.md)
+* [Containers](./containers.md)
+* [HSM Configuration](./hsm.md)
 
 ## Development Guides
 
-* [Contribution Guide](contributing.md)
-* [Deployment Guide](deployment.md)
+* [Contribution Guide](./contributing.md)
+* [Deployment Guide](./deployment.md)
